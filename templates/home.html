@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Paper Recommendation System</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #eef2f7, #dbe4f0);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header{
+            background: linear-gradient(135deg, #2c3e50, #4b6cb7);
+            padding: 40px 20px;
+            text-align: center;
+            color: #fff;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        header h1{
+            font-size: clamp(1.8rem, 4vw, 3rem);
+            font-weight: 700;
+        }
+
+        header p{
+            margin-top: 10px;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Main Section */
+        .container{
+            max-width: 1200px;
+            margin: auto;
+            padding: 50px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        /* Card */
+        .card{
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            transition: all 0.35s ease;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+
+        .card svg{
+            width: 140px;
+            height: 140px;
+            margin-bottom: 20px;
+        }
+
+        .card h2{
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .card p{
+            font-size: 0.95rem;
+            margin-top: 10px;
+            color: #666;
+        }
+
+        /* Footer */
+        footer{
+            margin-top: auto;
+            background: #2c3e50;
+            height: 80px;
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+        }
+
+        /* Mobile tweaks */
+        @media(max-width:600px){
+            header{
+                padding: 30px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Research Paper Recommendation System</h1>
+    <p>Search, explore and analyze academic research papers easily</p>
+</header>
+
+<main class="container">
+
+    <!-- Card 1 -->
+    <a href="{{url_for('searchname')}}" class="card">
+        <!-- SVG unchanged -->
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="24" width="14" height="44" rx="1" fill="#27ae60"/>
+            <rect x="32" y="12" width="14" height="56" rx="1" fill="#f39c12"/>
+        </svg>
+        <h2>Search Research Paper</h2>
+        <p>Find research papers by title or keywords instantly.</p>
+    </a>
+
+    <!-- Card 2 -->
+    <a href="{{url_for('search_byid')}}" class="card">
+        <!-- SVG unchanged -->
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="18" y="13" width="44" height="56" rx="4" fill="#ecf0f1"/>
+            <path d="M28 25L52 25" stroke="#3498db" stroke-width="4"/>
+        </svg>
+        <h2>Get Research Paper Info</h2>
+        <p>View detailed information of a paper using its ID.</p>
+    </a>
+
+</main>
+
+<footer> 
+    <p style="text-align: center; color: #fff; padding: 5px;">&copy; 2025 Research Paper Recommendation System</p>
+         <p style="text-align: center; color: #fff; padding: 20px;"> Developed by: Zaka Ullah</p>
+
+</footer>
+
+</body>
+</html>
